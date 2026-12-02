@@ -4,8 +4,12 @@ export default defineConfig({
   server: {
     allowedHosts: ['egov.mycses.ca'],
     proxy: {
-      '/api': 'http://127.0.0.1:3000',
-    }
+      '/api': {
+        target: 'https://egov.mycses.ca',
+        changeOrigin: true,
+        secure: true,
+      },
+    },
   },
   preview: {
     allowedHosts: ['egov.mycses.ca', 'localhost'],

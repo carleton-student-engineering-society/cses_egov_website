@@ -4,9 +4,9 @@
     "version": "1.0.0",
     "type": "module",
     "scripts": {
-        "dev": "node server.cjs & vite",
+        "dev": "node proxy/server.cjs & vite",
         "build": "tsc && vite build",
-        "start": "node server.cjs"
+        "start": "node proxy/server.cjs"
     },
     
     "devDependencies": {
