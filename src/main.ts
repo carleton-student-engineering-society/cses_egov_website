@@ -29,8 +29,8 @@ function renderPdfGrid(items: Array<{ name: string; url: string }>, filterQuery 
 
   pdfGrid.innerHTML = filtered.map(pdf => `
     <a href="/api/pdf-file/${encodeURIComponent(pdf.name)}" target="_blank" 
-       class="aspect-square bg-[#222831] rounded-lg p-6 flex flex-col items-center justify-center text-center hover:opacity-90 transition-opacity shadow-sm">
-      <div class="text-sm font-medium text-white line-clamp-3">
+       class="w-48 sm:w-56 aspect-[3/4] shrink-0 min-w-0 overflow-hidden bg-[#222831] rounded-lg p-6 flex flex-col items-center justify-center text-center hover:opacity-90 transition-opacity shadow-sm">
+      <div class="w-full min-w-0 text-sm font-medium text-white line-clamp-3 [overflow-wrap:anywhere]">
         ${escapeHtml(pdf.name)}
       </div>
     </a>
